@@ -1,0 +1,10 @@
+2020,Swimming,USA,Gold,11
+2020,Gymnastics,Japan,Silver,5
+2020,Track and Field,Kenya,Gold,3
+2020,Cycling,France,Bronze,2
+2020,Rowing,Great Britain,Gold,4
+2020,Fencing,Italy,Silver,3
+2020,Judo,Japan,Gold,9
+2020,Boxing,Cuba,Bronze,2
+2020,Wrestling,Russia,Gold,4
+2020,Diving,China,Gold,7
